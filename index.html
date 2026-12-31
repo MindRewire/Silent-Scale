@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Silent Scale</title>
+<meta name="claude:search" content="Sales page for Silent Scale, three PDF courses on making animated short videos with Claude, Gemini Neon and ElevenLabs. A visitor watches two sample videos, follows one video through five steps, flips through real course pages, picks from 25 characters, and sees the price and answers. Dark space look with a holographic ribbon, a masked mascot with SHHH tape, and red tape buttons. Also called a landing page or course page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="fonts.css" rel="stylesheet">
+<style>
+:root{--bg:#05060f;--panel:#0d1022;--line:#2b3052;--ink:#f3f5ff;--dim:#b4bad6;--tape:#cf1330;--red:#ff4a62;--gold:#ffc83d;--green:#2be884;--ice:#8fe6ff;
+--holo:linear-gradient(100deg,#74ecff 0,#5f9bff 18%,#a070ff 38%,#ff7fd0 55%,#ffd08a 69%,#7dffd6 84%,#5fb4ff 100%);
+--torn:polygon(0 6%,1.2% 0,98.6% 3%,100% 12%,99% 24%,100% 38%,98.9% 52%,100% 66%,99.1% 80%,100% 94%,98.4% 100%,1.6% 97%,0 90%,1% 76%,0 62%,1.1% 48%,0 34%,.9% 20%)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px;background:var(--bg)}
+body{margin:0;color-scheme:dark;color:var(--ink);font:500 16.5px/1.6 Montserrat,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%;height:auto}h1,h2,h3,p,ul,ol,figure,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
+h2{font:700 clamp(23px,3.5vw,43px)/1.14 Syncopate,Montserrat,sans-serif;letter-spacing:-.045em;text-wrap:balance}h3{font-weight:800;font-size:21px;line-height:1.25;letter-spacing:-.01em}
+p{max-width:62ch;text-wrap:pretty}.dim{color:var(--dim)}.lead{font-size:clamp(17px,1.5vw,20px);line-height:1.55;color:#d5daf0}
+.wrap{width:min(1240px,100% - max(10vw,36px));margin-inline:auto}section{position:relative;padding-block:clamp(64px,8vw,120px)}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--ice);outline-offset:4px}
+.tape{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:14px 34px;border:0;background:repeating-linear-gradient(92deg,#ffffff0d 0 1px,transparent 1px 5px),linear-gradient(180deg,#e01a39,#b80e28);color:#fff;font-weight:800;font-size:17px;text-decoration:none;clip-path:var(--torn);transform:rotate(-1.2deg);transition:transform .35s cubic-bezier(.2,1.6,.4,1),background-color .2s}
+.tape::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,#ffffff59 50%,transparent 60%);transform:translateX(-110%)}.tape:hover::after{transform:translateX(110%);transition:transform .65s}.tape:hover{transform:rotate(.6deg) scale(1.05)}.tape:active{transform:rotate(-1.2deg) scale(.97)}.tape:focus-visible{clip-path:none}
+.ghost{display:inline-flex;align-items:center;min-height:58px;padding:12px 6px;font-weight:700;text-underline-offset:7px;text-decoration-thickness:2px;text-decoration-color:#7f88c4;transition:text-underline-offset .25s}.ghost:hover{text-underline-offset:11px}
+.room{position:fixed;inset:0;z-index:-1;opacity:0;transition:opacity 1.1s}.r1{background:radial-gradient(90% 70% at 85% 30%,#4d0a20,transparent 70%)}.r2{background:radial-gradient(90% 70% at 15% 40%,#46310a,transparent 70%)}.r3{background:radial-gradient(90% 70% at 85% 60%,#063d27,transparent 70%)}.r0{background:radial-gradient(80% 60% at 50% 20%,#1d1550,transparent 72%)}
+body[data-room="0"] .r0,body[data-room="1"] .r1,body[data-room="2"] .r2,body[data-room="3"] .r3{opacity:1}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+@property --k{syntax:"<color>";inherits:true;initial-value:#ffc83d}
+.fig{position:relative;display:block}.ey{position:absolute;width:1.5%;aspect-ratio:1;margin:-.75% 0 0 -.75%;border-radius:50%;background:#fff;box-shadow:0 0 9px 2px #dff1ffb0;transition:transform .16s ease-out;animation:blink 5.2s infinite}
+@keyframes blink{0%,95.5%,100%{scale:1 1}97.5%{scale:1.15 .06}}
+.tlt{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+h2.wp{position:relative;width:fit-content}h2.wp i{position:absolute;inset:-5px -14px;z-index:1;background:repeating-linear-gradient(92deg,#ffffff0d 0 1px,transparent 1px 5px),linear-gradient(180deg,#e01a39,#b80e28);clip-path:var(--torn);transform:scaleX(0)}
+h2.pre span{opacity:0}h2.go i{animation:tp 1.05s cubic-bezier(.75,0,.2,1) both}h2.go span{animation:tx 1.05s step-end both}
+@keyframes tp{0%{transform:scaleX(0);transform-origin:0 50%}46%{transform:scaleX(1);transform-origin:0 50%}54%{transform:scaleX(1);transform-origin:100% 50%}100%{transform:scaleX(0);transform-origin:100% 50%}}@keyframes tx{0%{opacity:0}50%{opacity:1}100%{opacity:1}}
+#cash{position:fixed;inset:0;width:100%;height:100%;z-index:45;pointer-events:none}
+.opener{display:none;position:fixed;inset:0;z-index:70;pointer-events:none;animation:gone 0s 1.65s both}.first .opener{display:block}
+.opener div{position:absolute;inset:0;background:#05060f;display:grid;place-items:center;animation:.72s .93s cubic-bezier(.7,0,.25,1) both}.opener b{width:112vw;padding:clamp(12px,2.4vw,30px) 0;text-align:center;font:700 clamp(56px,14vw,190px)/1 Syncopate,Montserrat,sans-serif;letter-spacing:-.05em;color:#fff;background:repeating-linear-gradient(92deg,#ffffff0d 0 1px,transparent 1px 7px),linear-gradient(180deg,#e01a39,#b80e28);transform:rotate(-5deg);animation:slap .42s .12s cubic-bezier(.2,1.5,.4,1) both}
+.opener div:first-child{clip-path:polygon(0 0,52% 0,49% 9%,53% 19%,48% 31%,52% 42%,47% 52%,52% 63%,48% 74%,53% 85%,49% 94%,51% 100%,0 100%);animation-name:tl}.opener div:last-child{clip-path:polygon(52% 0,49% 9%,53% 19%,48% 31%,52% 42%,47% 52%,52% 63%,48% 74%,53% 85%,49% 94%,51% 100%,100% 100%,100% 0);animation-name:tr}
+@keyframes slap{from{transform:rotate(-14deg) scale(1.9);opacity:0}}@keyframes tl{to{transform:translateX(-62%) rotate(-7deg)}}@keyframes tr{to{transform:translateX(62%) rotate(6deg)}}@keyframes gone{to{visibility:hidden}}
+@media (prefers-reduced-motion:reduce){.first .opener{display:none}}
+h1,h2,.brand,.opener,.step h3,.info h3,.ex .w i,.hid i{text-transform:uppercase}
+</style>
+</head>
+<body data-room="0">
+<script>try{if(!sessionStorage.shh){sessionStorage.shh=1;document.documentElement.classList.add('first')}}catch(e){document.documentElement.classList.add('first')}</script>
+<div class="opener" aria-hidden="true"><div><b>Shhh</b></div><div><b>Shhh</b></div></div><canvas id="cash" aria-hidden="true"></canvas>
+<div class="room r0"></div><div class="room r1"></div><div class="room r2"></div><div class="room r3"></div>
+
+<style>
+.skip{position:fixed;left:16px;top:-80px;z-index:60;background:#fff;color:#000;padding:12px 18px}.skip:focus{top:12px}
+.nav{position:fixed;inset:0 0 auto;z-index:40;transition:background-color .3s}.nav.on{background:#05060f}
+.nav .wrap{display:flex;align-items:center;gap:26px;height:72px}.nav a{text-decoration:none;font-weight:600;font-size:15px}
+.brand{display:flex;align-items:center;gap:11px;margin-right:auto;font:700 14px/1 Syncopate,Montserrat,sans-serif!important;letter-spacing:-.02em;min-height:44px}.brand img{width:40px;height:40px}
+.nav .lk{color:#d2d7ee;padding:12px 0}.nav .lk:hover{color:#fff}.nav .tape{min-height:44px;padding:8px 22px;font-size:15px;font-weight:800}
+@media(max-width:860px){.nav .lk{display:none}}
+</style>
+<a class="skip" href="#courses">Skip to the courses</a>
+<header class="nav" id="nav"><div class="wrap">
+<a class="brand" href="#top"><img src="a/logo.png" alt="">Silent Scale</a>
+<a class="lk" href="#watch">Watch</a><a class="lk" href="#courses">Courses</a><a class="lk" href="#characters">Characters</a><a class="lk" href="#questions">Questions</a>
+<a class="tape" href="#price">Get the courses</a>
+</div></header>
+
+<style>
+.hero{min-height:min(100svh,980px);padding:0;overflow:clip;display:grid;isolation:isolate}
+.sky{position:absolute;inset:-12% -4% -4%;z-index:-3;background:url(a/space.jpg) 50% 45%/cover}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:34%;z-index:-1;background:linear-gradient(transparent,#05060fd9 62%,var(--bg))}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);align-items:center;gap:0 24px;padding-top:88px}
+.guy{position:absolute;z-index:-2;right:max(-6px,calc(50vw - 720px));bottom:-3%;width:min(840px,58vw,90svh)}.guy img{width:100%}.guy::before{content:"";position:absolute;inset:-6% 0 10%;background:radial-gradient(circle at 44% 40%,#6f7dff8c,#7a4dff3d 38%,transparent 64%)}.guy .fig{cursor:pointer;animation:rise 1.1s var(--od,0s) cubic-bezier(.15,1,.3,1) both}.guy .fig.no{animation:shake .6s}
+.first{--od:.95s}@keyframes rise{from{transform:translateY(16%) scale(.9)}}@keyframes shake{20%{transform:rotate(-3deg)}40%{transform:rotate(3deg)}60%{transform:rotate(-2deg)}80%{transform:rotate(1.4deg)}}@keyframes let{from{transform:translateX(-46px) skewX(14deg);opacity:0}}
+.txt>*{animation:let .8s calc(var(--od,0s) + var(--j,0)*.08s) cubic-bezier(.15,1,.3,1) both}.txt>:nth-child(2){--j:1}.txt>:nth-child(3){--j:2}.txt>:nth-child(4){--j:3}.txt>:nth-child(5){--j:4}
+h1{font:700 clamp(40px,7.3vw,106px)/.9 Syncopate,Montserrat,sans-serif;letter-spacing:-.065em;margin-left:-.04em}
+h1 span{display:block;width:max-content;padding-right:.08em;background:linear-gradient(180deg,#fff 20%,#f1f3fb 48%,#aeb7d2 86%);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 span+span{font-size:1.13em;background-image:var(--holo);background-size:220% 100%;animation:sweep 2.8s var(--od,0s) cubic-bezier(.2,.7,.2,1) both}
+@keyframes sweep{from{background-position:100% 0}to{background-position:0 0}}
+.say{font-size:clamp(20px,2.1vw,29px);line-height:1.32;font-weight:700;max-width:22em;margin:26px 0 14px;letter-spacing:-.015em;text-wrap:balance}
+.act{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;margin-top:28px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:38px}.facts div{display:flex;align-items:baseline;gap:9px;font-weight:600;color:#d5daf0}.facts b{font:700 25px/1 Syncopate,Montserrat,sans-serif;color:#fff;letter-spacing:-.04em}
+.bill{position:absolute;z-index:-2;width:190px;right:3%;top:20%}.bill img{animation:fl 9s ease-in-out infinite alternate}.bill.b{width:104px;right:41%;top:15%}.bill.b img{animation-duration:7s;animation-delay:-3s}
+@keyframes fl{from{transform:translateY(-12px) rotate(-7deg)}to{transform:translateY(16px) rotate(8deg)}}
+@media(max-width:860px){.hero{min-height:0}.sky{inset:-6% -30% 20%;background-position:60% 0}.hero .wrap{grid-template-columns:minmax(0,1fr);padding-top:0}.hero{padding-top:62px}.guy img{-webkit-mask:linear-gradient(#000 70%,transparent 97%);mask:linear-gradient(#000 70%,transparent 97%)}.guy{position:relative;right:auto;bottom:auto;width:min(112vw,600px);margin:0 auto;left:-3vw;order:0}.hero .txt{margin-top:-27vw;padding-bottom:24px}.hero{display:block}.hero::after{height:62%}.bill{top:74px;width:112px;right:-14px}.bill.b{display:none}h1{font-size:clamp(38px,12.9vw,92px)}h1 span{filter:drop-shadow(0 4px 14px #05060f)}.facts{gap:12px 24px;margin-top:30px}}
+@media(min-width:600px) and (max-width:860px){.hero .txt{margin-top:-170px}}
+</style>
+<main id="top">
+<section class="hero" id="hero">
+<div class="sky" data-p="-.16"></div>
+<div class="bill" data-p=".22" data-t="26"><img src="a/bill0.webp" alt=""></div><div class="bill b" data-p=".34" data-t="40"><img src="a/bill2.webp" alt=""></div>
+<div class="guy" data-p="-.07" data-t="-14"><span class="fig" id="shh"><img src="a/pose.webp" width="1024" height="1024" alt="The Silent Scale mascot: a white cracked mask with red SHHH tape over its mouth, one finger raised, holding a gold scale with cash on one side" fetchpriority="high"><i class="ey" style="left:36.13%;top:29.2%"></i><i class="ey" style="left:50.59%;top:29.2%"></i></span></div>
+<div class="wrap"><div class="txt">
+<h1><span>Silent</span><span>Scale</span></h1>
+<p class="say">Make animated videos people stop for. Never show your face, never draw a thing.</p>
+<p class="lead">Three courses that hand you the exact steps, the characters and the words to type.</p>
+<div class="act"><a class="tape" href="#price">Get all three courses</a><a class="ghost" href="#watch">Watch what you’ll make</a></div>
+<div class="facts"><div><b>3</b>courses</div><div><b>25</b>characters</div><div><b>56</b>prompts</div><div><b>198</b>pages</div></div>
+</div></div>
+</section>
+
+<style>
+.ribbon{overflow:clip;padding:0 0 10px}.ribbon div{display:flex;gap:14px;width:max-content;will-change:transform}.ribbon img{width:92px;height:103px;object-fit:cover;border-radius:4px 16px 4px 16px}
+.watch{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.16fr);gap:clamp(32px,6vw,96px);align-items:center}
+.phones{display:flex;gap:clamp(14px,2.4vw,34px);justify-content:center}
+.ph{position:relative;width:min(290px,47%);aspect-ratio:9/16;border-radius:26px;overflow:hidden;background:#000;border:1px solid #59609a;box-shadow:0 30px 70px #000a;flex:none}.ph+.ph{margin-top:54px}.ph video{width:100%;height:100%;object-fit:cover}
+.ph button{position:absolute;inset:auto 0 0;height:100%;border:0;background:linear-gradient(transparent 62%,#000c);display:flex;align-items:flex-end;justify-content:center;padding:0 10px 20px;font-weight:800;font-size:15px}
+.ph button span{display:flex;align-items:center;gap:9px;background:#fff;color:#0a0b16;padding:11px 17px;border-radius:99px;transition:transform .3s cubic-bezier(.2,1.6,.4,1)}.ph button:hover span{transform:scale(1.07)}.ph em{font-style:normal;white-space:nowrap}.ph button svg{width:13px;height:15px;flex:none}.ph.play button{display:none}.ph button:focus-visible{outline-offset:-6px;border-radius:26px}
+.watch h2+p{margin:24px 0 16px}
+@media(max-width:860px){.watch{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.ph button span{padding:9px 12px;font-size:13px;gap:6px}.ph button{padding-inline:4px}}
+</style>
+<div class="ribbon" aria-hidden="true"><div id="ribbon"></div></div>
+<section id="watch"><div class="wrap watch">
+<div><h2>No camera. No crew. Just the right words.</h2>
+<p class="lead">Both of these are Silent Scale videos. Every scene, every caption and the whole voiceover came from typing instructions into AI tools.</p>
+<p class="dim">Tap one to hear it. That’s the standard the courses are written for: a character people remember, one idea per scene, and movement that lands on the words.</p>
+<div class="act"><a class="ghost" href="#steps">See how one gets made</a></div></div>
+<div class="phones">
+<div class="ph tlt" data-full="a/auction.mp4"><video muted loop playsinline preload="none" poster="a/loop1.jpg" data-src="a/loop1.mp4" aria-label="Your life is up for auction, a 92 second animated video"></video><button type="button" aria-label="Play Your life is up for auction, with sound"><span><svg viewBox="0 0 13 15"><path d="M0 0l13 7.500L0 15z"/></svg><em>Play with sound</em></span></button></div>
+<div class="ph tlt" data-full="a/promo.mp4"><video muted loop playsinline preload="none" poster="a/loop2.jpg" data-src="a/loop2.mp4" aria-label="The Silent Scale course video, 89 seconds"></video><button type="button" aria-label="Play the Silent Scale course video, with sound"><span><svg viewBox="0 0 13 15"><path d="M0 0l13 7.500L0 15z"/></svg><em>Play with sound</em></span></button></div>
+</div></div></section>
+
+<style>
+.hush{background:#f2f1f4;color:#0c0d18;clip-path:polygon(0 2.2vw,14% .6vw,31% 1.8vw,52% 0,70% 1.6vw,88% .4vw,100% 1.9vw,100% calc(100% - 1.5vw),83% 100%,64% calc(100% - 1.7vw),45% calc(100% - .3vw),26% calc(100% - 1.9vw),9% calc(100% - .4vw),0 calc(100% - 1.6vw))}
+.hush .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(24px,5vw,80px)}
+.hush .mk{align-self:end;margin-bottom:calc(-1*clamp(64px,8vw,120px));width:100%;max-width:430px}
+.mk .ey{width:2.2%;margin:-1.1% 0 0 -1.1%}.hush h2{margin-bottom:14px}.hush p{color:#3c3f55}
+.ex{margin-top:36px;border-top:2px solid #0c0d18}.ex li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:6px 28px;align-items:center;padding:19px 0;border-bottom:1px solid #b9bac6}
+.ex .w{position:relative;justify-self:start;font-weight:800;font-size:clamp(19px,2vw,26px);line-height:1.2;letter-spacing:-.02em;border:0;background:none;padding:7px 12px 7px 0;text-align:left;color:#0c0d18;min-height:44px}
+.ex .w i{position:absolute;inset:4px -14px 4px -12px;background:repeating-linear-gradient(92deg,#ffffff12 0 1px,transparent 1px 5px),linear-gradient(180deg,#e01a39,#b80e28);clip-path:var(--torn);display:grid;place-items:center;color:#fff;font:700 17px/1 Syncopate,Montserrat,sans-serif;font-style:normal;letter-spacing:-.02em;transform:rotate(-1.6deg);transform-origin:0 50%;transition:transform .55s cubic-bezier(.5,-.3,.7,1),opacity .4s .12s}
+.ex li:nth-child(even) .w i{transform:rotate(1.3deg)}.ex .w.off i,.ex li:nth-child(even) .w.off i{transform:translate(26px,54px) rotate(19deg);opacity:0}.ex b{font-weight:700}
+@media(max-width:760px){.hush .wrap{grid-template-columns:minmax(0,1fr)}.hush .mk{order:2;width:74%;margin-inline:auto;margin-bottom:calc(-1*clamp(64px,8vw,120px));margin-top:10px}.ex li{grid-template-columns:minmax(0,1fr)}.ex .w i{right:-26px}}
+</style>
+<section class="hush"><div class="wrap">
+<span class="fig mk"><img src="a/front.webp" alt="" width="864" height="1152" loading="lazy"><i class="ey" style="left:41.72%;top:26.96%"></i><i class="ey" style="left:58.28%;top:26.85%"></i></span>
+<div><h2>Shhh. You don’t need any of that.</h2>
+<p class="lead" style="color:#3c3f55">Here’s what stops most people before they start. We taped over it. Tap the tape if you want to look.</p>
+<ul class="ex" id="ex">
+<li><button class="w" type="button" aria-label="A camera and your face">A camera and your face<i><b>Shhh</b></i></button><p>A character does the talking. You stay out of it.</p></li>
+<li><button class="w" type="button" aria-label="Drawing skills">Drawing skills<i><b>Shhh</b></i></button><p>You describe the character in words. Gemini draws it.</p></li>
+<li><button class="w" type="button" aria-label="Animation software">Animation software<i><b>Shhh</b></i></button><p>You say what moves and how fast. Claude or Neon builds the scene.</p></li>
+<li><button class="w" type="button" aria-label="A good microphone">A good microphone<i><b>Shhh</b></i></button><p>ElevenLabs reads your script in a voice you pick.</p></li>
+<li><button class="w" type="button" aria-label="Years of practice">Years of practice<i><b>Shhh</b></i></button><p>The prompts are written out in full. Copy, fill in the blanks, send.</p></li>
+</ul></div>
+</div></section>
+
+<style>
+.steps{display:grid;gap:22px;margin-top:56px}
+.step{position:sticky;top:calc(88px + var(--i)*13px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(500px,68svh);background:var(--panel);border:1px solid var(--line);border-radius:6px 34px 6px 34px;overflow:hidden;box-shadow:0 -18px 50px #0007}
+.step>div:first-child{padding:clamp(24px,4vw,56px);display:flex;flex-direction:column;justify-content:center;gap:14px}.step h3{font:700 clamp(23px,3vw,38px)/1.1 Syncopate,Montserrat,sans-serif;letter-spacing:-.05em}.step .n{color:var(--red);font-weight:800}
+.step .use{font-size:15px;color:var(--dim)}.vis{position:relative;display:grid;place-items:center;overflow:hidden;background:#070816;min-height:250px}
+.idea{font-weight:800;font-size:clamp(23px,2.9vw,38px);line-height:1.15;letter-spacing:-.025em;padding:36px;max-width:14em;text-wrap:balance}
+.script{padding:32px clamp(22px,3.4vw,48px);width:100%;display:grid;gap:12px}.script div{display:grid;grid-template-columns:62px 1fr;gap:14px;font-weight:600}.script span{color:var(--gold);font-weight:700;font-size:14px;padding-top:2px}
+.script .wave{display:flex;align-items:center;gap:3px;height:48px;margin-top:10px}.wave i{flex:1;background:var(--ice);border-radius:3px;height:calc(var(--h)*1%)}
+.vis .char{height:118%;aspect-ratio:1;align-self:start;margin-top:4%}.vis .char img{width:100%;height:100%}.vis .clip{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:50% 34%}
+.vis .post{width:min(230px,56%);aspect-ratio:9/16;border-radius:22px;object-fit:cover;border:1px solid #6a72b0;transform:translateY(14%) rotate(4deg);box-shadow:0 30px 60px #000c}
+.step{transform-origin:50% 0;will-change:transform}.step::after{content:"";position:absolute;inset:0;background:#04050d;opacity:var(--d,0);pointer-events:none}.idea span{opacity:0}.idea.on span{animation:ty .01s calc(var(--n)*38ms) both}@keyframes ty{to{opacity:1}}.wave i{animation:wv 1.1s calc(var(--n)*-137ms) ease-in-out infinite alternate}@keyframes wv{from{transform:scaleY(.3)}}
+@media(max-width:760px){.step{grid-template-columns:minmax(0,1fr);top:calc(76px + var(--i)*8px);min-height:0}.vis{height:250px;min-height:0}.step>div:first-child{padding:24px;gap:10px}.vis .char{height:300px}.idea{padding:24px}.script{padding:20px 22px;gap:7px;font-size:15px}.script .wave{height:30px;margin-top:4px}}
+@media(max-height:640px){.step{position:relative;top:0}}
+</style>
+<section id="steps"><div class="wrap">
+<h2>One video, start to finish</h2>
+<p class="lead" style="margin-top:22px">Course 1 is built on five steps. Each one makes the thing the next one needs. Here they are on a real video, the auction one you saw above.</p>
+<div class="steps">
+<article class="step" style="--i:0"><div><h3><span class="n">1.</span> Idea</h3><p>Get twenty ideas in one message, score the best three, and keep the one that makes a stranger stop.</p><p class="use">ChatGPT, free plan</p></div><div class="vis"><p class="idea" id="idea">“Every morning, your life goes up for auction.”</p></div></article>
+<article class="step" style="--i:1"><div><h3><span class="n">2.</span> Script</h3><p>Sixty seconds of words in five parts, a voice that sounds alive, and a shot list timed to the voice.</p><p class="use">Claude and ElevenLabs</p></div><div class="vis"><div class="script"><div><span>Hook</span>Every morning, your life goes up for auction.</div><div><span>Problem</span>Your first hour. Sold to your phone.</div><div><span>Turn</span>This is the hour that changes people.</div><div><span>Payoff</span>One hour a night is nine work weeks a year.</div><div class="wave" id="wave" style="display:flex"></div></div></div></article>
+<article class="step" style="--i:2"><div><h3><span class="n">3.</span> Character</h3><p>One face, built in five parts, then saved in every pose you need so it never changes between scenes.</p><p class="use">Gemini image tool and Neon</p></div><div class="vis" style="background:radial-gradient(circle at 50% 45%,#5a0d22,#0b0713 70%)"><span class="fig char"><img src="a/pose.webp" alt="The finished SHHH character" width="1024" height="1024" loading="lazy"><i class="ey" style="left:36.13%;top:29.2%"></i><i class="ey" style="left:50.59%;top:29.2%"></i></span></div></article>
+<article class="step" style="--i:3"><div><h3><span class="n">4.</span> Animate</h3><p>Send one scene at a time. You get the words that control speed, weight and camera, plus the fix to send when something looks off.</p><p class="use">Claude or Neon, either one works</p></div><div class="vis"><video class="clip" muted loop playsinline preload="none" poster="a/loop3.jpg" data-src="a/loop3.mp4" aria-label="An animated scene from the auction video"></video></div></article>
+<article class="step" style="--i:4"><div><h3><span class="n">5.</span> Post</h3><p>Put the clips in order, add captions and sound, export it right, write the caption, then read the numbers and improve the next one.</p><p class="use">CapCut and TikTok, both free</p></div><div class="vis" style="background:linear-gradient(140deg,#241a63,#0b1637 60%,#0a3140)"><video class="post" muted loop playsinline preload="none" poster="a/loop1.jpg" data-src="a/loop1.mp4" aria-label="The finished auction video"></video></div></article>
+</div></div></section>
+
+<style>
+.course{padding-block:clamp(64px,8vw,120px)}.cg{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(36px,6vw,100px);align-items:center}.flip .cg{grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr)}.flip .bk{order:2}
+.bk{perspective:1700px;max-width:410px;width:100%;margin-inline:auto;position:relative;z-index:3}.bk button{display:block;width:100%;padding:0;border:0;background:none;aspect-ratio:3/4;position:relative;transform-style:preserve-3d;transform:rotateY(var(--ry,-20deg)) rotateX(2deg);transition:none}
+.bk button>*{position:absolute;inset:0;border-radius:3px 7px 7px 3px}.bk img{width:100%;height:100%;object-fit:cover;border-radius:inherit;backface-visibility:hidden}.bk .bs{box-shadow:0 44px 70px #000b}.bk .lf{transform-style:preserve-3d;transform-origin:0 50%;transform:translateZ(1px) rotateY(calc(var(--pk,0deg)*.4));transition:transform 1s .12s cubic-bezier(.5,0,.15,1)}.bk .cv{transform:translateZ(3px) rotateY(var(--pk,0deg));transition:transform 1s cubic-bezier(.5,0,.15,1)}
+.bk .lf::after{content:"";position:absolute;inset:0;border-radius:7px 3px 3px 7px;transform:rotateY(180deg);backface-visibility:hidden;background:#0b0b14}.bk .lf:not(.cv)::after{background:linear-gradient(270deg,#000b,transparent 12%),var(--pg) 50%/cover}.bk .cv::before{content:"";position:absolute;inset:0;z-index:1;border-radius:inherit;backface-visibility:hidden;background:linear-gradient(90deg,#0007 0,#fff5 1.6%,#0003 3.6%,transparent 8%),linear-gradient(115deg,transparent 38%,#ffffff38 50%,transparent 62%) var(--gl,140%) 0/260% 100% no-repeat}
+.bk u{left:auto!important;right:0!important;width:26px;height:98.800%;top:.6%!important;border-radius:0!important;background:repeating-linear-gradient(90deg,#fffaf0 0 1px,#cfc7b8 1px 3px);transform-origin:100% 50%;transform:rotateY(90deg)}
+.bk .sh{perspective:1700px}.bk .sh{transition:transform .9s cubic-bezier(.5,0,.15,1)}.bk.op .sh{transform:translateX(33%) scale(.65)}.bk.op .cv{transform:translateZ(1px) rotateY(-171deg)}.bk.op .lf:not(.cv){transform:translateZ(2px) rotateY(-164deg)}.bk p{position:relative;z-index:2;text-align:center;margin:34px auto 0;font-weight:700;font-size:15px;color:#dfe3f6;text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--c)}
+.course h2{margin-bottom:18px}.meta{color:var(--c);font-weight:700;margin-bottom:12px}
+.get{margin-top:30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 34px}.get b{display:block;font-weight:800;margin-bottom:3px}.get li{color:var(--dim);font-size:15.5px;line-height:1.5}.get b{color:var(--ink);font-size:17px}
+.look{margin-top:clamp(40px,5vw,72px)}.lh{display:flex;align-items:center;gap:12px;margin-bottom:18px}.lh h3{margin-right:auto}
+.ar{width:46px;height:46px;border-radius:50%;border:1px solid #6b739f;background:#0b0d1d;display:grid;place-items:center;transition:background-color .2s,color .2s}.ar:hover{background:#fff;color:#000}.ar svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4}
+.sc{perspective:1300px;display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:16px 0 24px;scrollbar-color:var(--c) transparent;scrollbar-width:thin}.sc button{flex:none;width:min(300px,74vw);scroll-snap-align:start;padding:0;border:1px solid #3a3f63;border-radius:4px 12px 12px 4px;overflow:hidden;background:#0a0a10;transition:translate .35s cubic-bezier(.2,.8,.2,1),border-color .2s}.sc button:hover{translate:0 -10px;border-color:var(--c)}.sc img{width:100%}
+@media(max-width:860px){.cg,.flip .cg{grid-template-columns:minmax(0,1fr)}.flip .bk{order:0}.bk{max-width:270px}}@media(max-width:520px){.get{grid-template-columns:minmax(0,1fr);gap:16px}}
+dialog{border:0;padding:0;background:none;max-width:none;max-height:none;width:100%;height:100%;color:var(--ink)}dialog::backdrop{background:#03040bf2}dialog[open]{display:grid;place-items:center;animation:zo .35s cubic-bezier(.2,.9,.3,1)}@keyframes zo{from{transform:scale(.94)}}dialog>img{max-height:92svh;max-width:94vw;width:auto;border-radius:6px}.x{position:fixed;top:14px;right:14px;min-height:48px;padding:0 22px;border-radius:99px;border:0;background:#fff;color:#000;font-weight:800}
+</style>
+<div id="courses">
+<section class="course" data-room="1" style="--c:#ff6a7d"><div class="wrap">
+<div class="cg"><div class="bk"><div class="sh"><button type="button" aria-label="Open or close the book, Course 1" aria-expanded="false"><span class="bs"><img src="a/k1_16.webp" alt="" loading="lazy"></span><u></u><span class="lf" style="--pg:url(a/k1_4.webp)"><img src="a/k1_9.webp" alt="" loading="lazy"></span><span class="lf cv"><img src="a/cover1.webp" alt="Course 1 cover, How to make premium animations" loading="lazy"></span></button></div><p>Tap to open</p></div>
+<div><p class="meta">Course 1, 50 pages, 14 prompts</p><h2>Premium Animations</h2><p class="lead">Go from a blank chat to a finished video. Short intro, then straight into the work.</p>
+<ul class="get"><li><b>The five-step system</b>What to do, in what order, and which tool to open.</li><li><b>14 ready prompts</b>From the idea machine to the caption writer.</li><li><b>Six premium rules</b>The checks that separate polished from cheap.</li><li><b>Words that control motion</b>“Make it smoother” is vague. These aren’t.</li><li><b>Fix-it messages</b>See the problem, send the line, move on.</li><li><b>Your first seven days</b>A day-by-day plan that ends with one posted video.</li></ul></div></div>
+<div class="look"><div class="lh"><h3>Look inside Course 1</h3></div><div class="sc" tabindex="0" aria-label="Pages from Course 1" data-k="1" data-pages="4:The five steps|9:What makes it look premium|16:The 60-second shape|25:Build a character in five parts|36:The words that control movement|47:Your first seven days"></div></div>
+</div></section>
+
+<section class="course flip" data-room="2" style="--c:#ffc83d"><div class="wrap">
+<div class="cg"><div class="bk"><div class="sh"><button type="button" aria-label="Open or close the book, Course 2" aria-expanded="false"><span class="bs"><img src="a/k2_6.webp" alt="" loading="lazy"></span><u></u><span class="lf" style="--pg:url(a/k2_7.webp)"><img src="a/k2_14.webp" alt="" loading="lazy"></span><span class="lf cv"><img src="a/cover2.webp" alt="Course 2 cover, 20+ characters" loading="lazy"></span></button></div><p>Tap to open</p></div>
+<div><p class="meta">Course 2, 87 pages, 31 prompts</p><h2>The Characters</h2><p class="lead">Nobody follows a topic. They follow a face. Here are 25, with the full prompt behind each one.</p>
+<ul class="get"><li><b>25 finished characters</b>24 in the cast, plus The Snooze as a bonus.</li><li><b>Which one to use when</b>What each stands for, how it moves, how it sounds.</li><li><b>Video ideas for the cast</b>Opening lines written for the main 24.</li><li><b>Poses and expressions</b>Prompts that keep the same face every time.</li><li><b>Two in one scene</b>Put a hero and a villain in the same shot.</li><li><b>Invent your own</b>A blank template and a character inventor.</li></ul></div></div>
+<div class="look"><div class="lh"><h3>Look inside Course 2</h3></div><div class="sc" tabindex="0" aria-label="Pages from Course 2" data-k="2" data-pages="5:Six jobs a character can have|6:Meet all 24|14:The King|7:Pick by topic|8:Casting that works|12:Make it yours before you post"></div></div>
+</div></section>
+</div>
+
+<style>
+.cast{padding-top:0}#cast{transition:--k .7s}.stage{position:relative;aspect-ratio:1080/560;margin-top:clamp(70px,8vw,120px)}
+.bgc{position:absolute;inset:0;overflow:hidden;border-radius:6px 40px 6px 40px;border:1px solid color-mix(in srgb,var(--k) 55%,#2b3052);background:radial-gradient(circle at 71% 62%,color-mix(in srgb,var(--k) 62%,#08090f),color-mix(in srgb,var(--k) 16%,#08090f) 46%,#08090f 76%)}
+.bgc::before{content:"";position:absolute;left:71%;top:62%;width:170%;aspect-ratio:1;margin:-85% 0 0 -85%;background:repeating-conic-gradient(color-mix(in srgb,var(--k) 34%,transparent) 0 7deg,transparent 7deg 18deg);-webkit-mask:radial-gradient(#000,transparent 62%);mask:radial-gradient(#000,transparent 62%);animation:spin 70s linear infinite}@keyframes spin{to{transform:rotate(1turn)}}
+.big{position:absolute;left:0;right:-20%;bottom:-.12em;font:700 clamp(80px,17vw,235px)/.8 Syncopate,Montserrat,sans-serif;letter-spacing:-.08em;text-transform:uppercase;white-space:nowrap;color:#ffffff12;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.act2{position:absolute;right:3%;bottom:1px;height:117%;width:52%;transition:transform .45s cubic-bezier(.2,.8,.2,1)}.act2 img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 100%;transform-origin:50% 100%;animation:sway 5s ease-in-out infinite alternate}@keyframes sway{from{transform:rotate(-1.1deg)}to{transform:rotate(1.1deg) scale(1.012)}}
+.act2 img.in{animation:jin .75s cubic-bezier(.2,1.5,.35,1) both,sway 5s .75s ease-in-out infinite alternate}@keyframes jin{from{transform:translate(34%,12%) rotate(13deg) scale(.7);opacity:0}}.act2 img.out{animation:jout .38s cubic-bezier(.6,0,.9,.5) both}@keyframes jout{to{transform:translate(-40%,8%) rotate(-12deg) scale(.75);opacity:0}}
+.info.sw>*{animation:let .5s cubic-bezier(.15,1,.3,1) both}.info.sw>:nth-child(2){animation-delay:.06s}.info.sw>:nth-child(3){animation-delay:.12s}
+.info{position:absolute;inset:0 48% 0 0;padding:clamp(22px,4vw,56px);display:flex;flex-direction:column;justify-content:center;gap:12px}
+.info h3{font:700 clamp(25px,3.7vw,46px)/1 Syncopate,Montserrat,sans-serif;letter-spacing:-.055em;color:var(--k)}.info .ln{font-size:clamp(17px,1.7vw,22px);font-weight:700;line-height:1.35}.info dl{display:grid;gap:9px;font-size:15px;line-height:1.45}.info dt{font-weight:700;color:#fff}.info dd{color:#c6cbe4}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:10px;margin-top:20px}.pick button{padding:0;border:2px solid transparent;border-radius:4px 16px 4px 16px;overflow:hidden;background:#111;transition:transform .3s cubic-bezier(.2,1.6,.4,1),border-color .2s}.pick img{width:100%;aspect-ratio:1/1.1;object-fit:cover}.pick button:hover{transform:translateY(-5px)}.pick button[aria-pressed=true]{border-color:var(--k)}
+.pr{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center;margin-top:clamp(56px,7vw,100px)}
+.box{background:#0a0b16;border:1px solid #474d78;border-radius:14px;padding:22px 24px 0;position:relative;overflow:hidden}.box header{font-weight:800;margin-bottom:12px;color:var(--k)}.box p{font-size:15.5px;margin-bottom:12px}.box .hid{position:relative;height:172px;margin:4px -24px 0;padding:6px 24px}.hid s{display:block;height:12px;border-radius:3px;background:#2a2e4b;margin-bottom:12px;text-decoration:none}
+.hid i{position:absolute;left:-14px;right:-14px;top:46px;height:74px;display:grid;place-items:center;transform:rotate(-2.4deg);background:repeating-linear-gradient(92deg,#ffffff0d 0 1px,transparent 1px 5px),linear-gradient(180deg,#e01a39,#b80e28);font:700 clamp(17px,2.4vw,27px)/1 Syncopate,Montserrat,sans-serif;letter-spacing:-.04em}
+.sheets{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1.24fr) minmax(0,.86fr);gap:18px;margin-top:clamp(56px,7vw,100px)}.sheets figure{display:grid;grid-template-rows:auto 1fr;gap:12px}.sheets .im{height:clamp(190px,24vw,310px);overflow:hidden;border-radius:4px 22px 4px 22px}.sheets img{width:100%;height:100%;object-fit:cover}.sheets figcaption{font-size:15.5px;color:var(--dim)}.sheets b{color:var(--ink);display:block}
+@media(max-width:760px){.stage{aspect-ratio:auto;padding-top:76vw;margin-top:64px}.act2{height:86vw;width:88%;right:6%;top:-10vw;bottom:auto}.bgc{background:radial-gradient(circle at 50% 38vw,color-mix(in srgb,var(--k) 60%,#08090f),color-mix(in srgb,var(--k) 14%,#08090f) 60vw,#08090f 80vw)}.bgc::before{left:50%;top:38vw}.big{bottom:auto;top:46vw;left:4%}.info{position:relative;inset:auto;background:linear-gradient(transparent,#08090ff2 40px);padding:46px 22px 26px;min-height:300px}.pick{grid-template-columns:repeat(auto-fill,minmax(58px,1fr));gap:8px}.pr,.sheets{grid-template-columns:minmax(0,1fr)}.sheets .im{height:58vw}}
+</style>
+<section class="cast" id="characters" data-room="2" style="--c:#ffc83d"><div class="wrap">
+<h2>Pick a face</h2><p class="lead" style="margin:18px 0 30px">Tap anyone. This is a taste of what the course tells you about each one.</p>
+<div id="cast" style="--k:#FFC83D"><div class="stage" id="stage"><div class="bgc"><div class="big" id="big" aria-hidden="true">King</div></div><div class="act2" id="act2"><img src="a/t_king.webp" alt="The King"></div><div class="info"><h3 id="cn">The King</h3><p class="ln" id="cl">He already won. He never rushes.</p><dl><div><dt>Stands for</dt><dd id="cs">Success, status, wealth</dd></div><div id="mvw"><dt>How he or she moves</dt><dd id="cm">Turns his head slowly, then stops dead. Adjusts his tie before the big line.</dd></div><div id="vow"><dt>Voice</dt><dd id="cv">Deep, slow, almost bored.</dd></div></dl></div></div>
+<div class="pick" id="pick" role="group" aria-label="Choose a character"></div>
+<div class="pr"><div class="box"><header id="pt">Prompt: The King</header><p id="p1"></p><p id="p2"></p><div class="hid" aria-hidden="true"><s style="width:94%"></s><s style="width:82%"></s><s style="width:90%"></s><s style="width:64%"></s><s style="width:88%"></s><s style="width:71%"></s><i>In Course 2</i></div></div>
+<div><h3 style="font-size:clamp(22px,2.4vw,30px)">The words behind the face</h3><p class="lead" style="margin:14px 0">Head, face, outfit, pose, materials, exact colors, light, framing. Every prompt covers all of it, which is why the result looks finished.</p><p class="dim">Each character also comes with three swaps, so yours doesn’t look like everyone else’s.</p></div></div></div>
+<div class="sheets"><figure><div class="im tlt"><img src="a/s_pose.webp" alt="The King in four full-body poses" loading="lazy"></div><figcaption><b>The pose sheet</b>One character, four poses, same face.</figcaption></figure><figure><div class="im tlt"><img src="a/s_expr.webp" alt="The King with six expressions" loading="lazy"></div><figcaption><b>The expression sheet</b>Six moods to match your script.</figcaption></figure><figure><div class="im tlt"><img src="a/s_duo.webp" alt="The Devil handing a phone to the Angel" loading="lazy"></div><figcaption><b>The two-character scene</b>Tension without a word.</figcaption></figure></div>
+</div></section>
+
+<style>
+.roads{margin-top:clamp(48px,6vw,84px);border-top:1px solid #2f6b50}.roads li{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.5fr) minmax(0,.8fr);gap:6px 28px;padding:20px 0;border-bottom:1px solid #1f4a39;align-items:baseline}.roads b{font-size:20px;font-weight:800}.roads span{color:#8df5be;font-weight:600;font-size:15px}
+.biz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}.biz{margin-top:clamp(60px,7vw,110px)!important}.biz .im{position:relative;aspect-ratio:1/1.05;border-radius:4px 26px 4px 26px;background:radial-gradient(circle at 50% 62%,var(--b),#0a0b14 82%);transform-style:preserve-3d}.biz img{position:absolute;left:4%;bottom:0;width:92%;height:112%;object-fit:contain;object-position:50% 100%;transform-origin:50% 100%;transform:translateZ(50px);transition:transform .55s cubic-bezier(.2,1.6,.35,1)}.biz figure:hover img{transform:translateZ(70px) scale(1.09) rotate(-2.5deg)}.biz figcaption{margin-top:12px;color:var(--dim);font-size:15.5px}.biz b{display:block;color:var(--ink);font-size:18px}
+@media(max-width:760px){.roads li{grid-template-columns:minmax(0,1fr)}.biz{gap:10px}.biz figcaption{font-size:13.500px;line-height:1.4}.biz b{font-size:15px}}
+</style>
+<section class="course" data-room="3" style="--c:#2be884"><div class="wrap">
+<div class="cg"><div class="bk"><div class="sh"><button type="button" aria-label="Open or close the book, Course 3" aria-expanded="false"><span class="bs"><img src="a/k3_24.webp" alt="" loading="lazy"></span><u></u><span class="lf" style="--pg:url(a/k3_57.webp)"><img src="a/k3_4.webp" alt="" loading="lazy"></span><span class="lf cv"><img src="a/cover3.webp" alt="Course 3 cover, Monetize" loading="lazy"></span></button></div><p>Tap to open</p></div>
+<div><p class="meta">Course 3, 61 pages, 11 prompts</p><h2>Monetize</h2><p class="lead">You can make them. Now learn to sell them, grow the page, and keep the business tidy.</p>
+<ul class="get"><li><b>Grow the page</b>Pick a lane, plan 30 videos, turn viewers into followers.</li><li><b>Price your work</b>Three packages, plus how to find your lowest price.</li><li><b>Find first clients</b>Who to message, what to say, and what to do on the call.</li><li><b>Deliver in seven days</b>From deposit to final files, step by step.</li><li><b>Sell your own products</b>What to make, where to list it, how to launch.</li><li><b>The 90-day plan</b>Three months of checkboxes to print.</li></ul></div></div>
+<ul class="roads"><li><b>Client work</b><p>Businesses pay you to make animations for them.</p><span>No followers needed</span></li><li><b>Your own products</b><p>Character packs, prompts, templates and guides.</p><span>A small, loyal audience helps</span></li><li><b>Affiliate links</b><p>You recommend tools you use and earn a cut.</p><span>Any size page</span></li><li><b>Brand deals</b><p>A company pays to be in your video.</p><span>Usually after about 1,000 followers</span></li><li><b>Platform money</b><p>TikTok and YouTube share what they earn.</p><span>10,000 followers on TikTok</span></li></ul>
+<h3 style="margin-top:clamp(48px,6vw,84px);font-size:clamp(22px,2.4vw,30px)">What selling it looks like</h3><p class="dim" style="margin-top:8px">Three sample mascots from the course, made for businesses we invented.</p>
+<div class="biz"><figure><div class="im tlt" style="--b:#8a5a22"><img src="a/m_brew.webp" alt="A coffee cup mascot in an apron" loading="lazy"></div><figcaption><b>Captain Brew</b>Coffee shop</figcaption></figure><figure><div class="im tlt" style="--b:#9a7a1c"><img src="a/m_keya.webp" alt="A gold key mascot in a suit" loading="lazy"></div><figcaption><b>Keya</b>Real estate agent</figcaption></figure><figure><div class="im tlt" style="--b:#3f7a1c"><img src="a/m_iron.webp" alt="A kettlebell mascot in a gym jacket" loading="lazy"></div><figcaption><b>Ironhead</b>Gym</figcaption></figure></div>
+<div class="look"><div class="lh"><h3>Look inside Course 3</h3></div><div class="sc" tabindex="0" aria-label="Pages from Course 3" data-k="3" data-pages="4:Five ways this skill pays|7:Be known for one thing|24:This is what you’re selling|27:What to charge|38:Deliver in seven days|57:Your 90-day plan"></div></div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(32px,6vw,100px)}
+.tools li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 18px;padding:17px 0;border-bottom:1px solid var(--line)}.tools b{font-size:19px;font-weight:800}.tools em{font-style:normal;font-weight:800;font-size:19px}.tools span{color:var(--dim);font-size:15.5px;grid-column:1/-1}
+.fit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:clamp(64px,8vw,120px)}.fit>div{padding:clamp(26px,4vw,54px)}.fit .y{background:#eef0fb;color:#0b0c18;border-radius:6px 0 0 34px}.fit .z{background:#11142b;border-radius:0 34px 6px 0}.fit h3{font-size:clamp(21px,2.3vw,28px);margin-bottom:18px}.fit li{padding:11px 0;border-top:1px solid #8a90b040}
+@media(max-width:760px){.two,.fit{grid-template-columns:minmax(0,1fr)}.fit .y{border-radius:6px 30px 0 0}.fit .z{border-radius:0 0 6px 30px}}
+</style>
+<section data-room="0"><div class="wrap">
+<div class="two"><div><h2>What you’ll need to run it</h2><p class="lead" style="margin:22px 0 14px">The courses teach you the tools. The tools have their own plans, paid to those companies, not to us.</p><p><b>Lowest-cost start: $26 a month.</b> <span class="dim">Claude Pro plus ElevenLabs. Add Google AI Pro when you want Neon too.</span></p><p class="dim" style="margin-top:14px;font-size:14.5px">US prices, checked December 2026. They can change.</p></div>
+<ul class="tools"><li><b>Claude Pro</b><em>$20 / month</em><span>Writes the script and builds the animated scenes</span></li><li><b>ElevenLabs Starter</b><em>$6 / month</em><span>The voice, connected straight to Claude</span></li><li><b>Google AI Pro, for Gemini Neon</b><em>$19.99 / month</em><span>Makes the character images and can animate too</span></li><li><b>ChatGPT, CapCut and TikTok</b><em>Free</em><span>Ideas, editing and posting</span></li></ul></div>
+<div class="fit"><div class="y"><h3>This is for you if</h3><ul><li>You want to post videos without being on camera</li><li>You have ideas but no animation skills</li><li>You’d rather copy a working prompt than guess</li><li>You want to offer animation as a service</li></ul></div><div class="z"><h3>Skip it if</h3><ul><li>You want a button that does everything for you</li><li>You can’t give it an hour or two a day in week one</li><li>You expect money or views to be guaranteed</li><li>You don’t want to pay for any AI tool</li></ul></div></div>
+</div></section>
+
+<style>
+.price{overflow:clip;isolation:isolate;padding-bottom:clamp(150px,20vw,300px)}.price::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(var(--bg),#05060fb8 24%,#05060f55 60%,var(--bg)),url(a/space.jpg) 50% 60%/cover}
+.pile{position:absolute;z-index:-1;left:50%;bottom:-10px;width:max(1000px,106vw);max-width:none;transform:translateX(-50%);-webkit-mask:linear-gradient(transparent,#000 30%,#000 78%,transparent);mask:linear-gradient(transparent,#000 30%,#000 78%,transparent);filter:brightness(.72) contrast(1.15)}
+.offer{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:#070918f2;border:1px solid #7079b8;border-radius:8px 44px 8px 44px;margin-top:44px;overflow:hidden}
+.fan{position:relative;display:flex;justify-content:center;align-items:center;padding:46px 20px;background:radial-gradient(circle at 50% 60%,#33227a,transparent 70%)}.fan img{width:38%;max-width:220px;border-radius:3px 6px 6px 3px;box-shadow:0 20px 40px #000b;transition:transform .6s cubic-bezier(.2,1.2,.3,1)}.fan img:nth-child(1){transform:rotate(-9deg) translate(16%,6%)}.fan img:nth-child(2){z-index:1;transform:translateY(-3%) scale(1.09)}.fan img:nth-child(3){transform:rotate(9deg) translate(-16%,6%)}.offer:hover .fan img:nth-child(1){transform:rotate(-13deg) translate(4%,6%)}.offer:hover .fan img:nth-child(3){transform:rotate(13deg) translate(-4%,6%)}
+.of{padding:clamp(26px,4vw,52px)}.of h3{font-size:24px}.num{font:700 clamp(46px,6.5vw,82px)/1 Syncopate,Montserrat,sans-serif;letter-spacing:-.08em;margin:14px 0 6px -.04em}.of li{display:flex;gap:12px;padding:8px 0}.of li svg{flex:none;width:20px;height:20px;margin-top:3px;fill:none;stroke:var(--green);stroke-width:3}.of ul{margin:20px 0 26px}.of .tape{width:100%;min-height:66px;font-size:19px}.note{margin-top:16px;font-size:15px;color:#c9cee7}.note:empty{display:none}
+@media(max-width:860px){.offer{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="price" id="price" data-room="0"><img class="pile" src="a/pile.webp" alt=""><div class="wrap">
+<h2>All three. One payment.</h2><p class="lead" style="margin-top:18px">No upsells, no monthly fee from us. Everything on this page is included.</p>
+<div class="offer"><div class="fan"><img src="a/cover1.webp" alt="Course 1" loading="lazy"><img src="a/cover2.webp" alt="Course 2" loading="lazy"><img src="a/cover3.webp" alt="Course 3" loading="lazy"></div>
+<div class="of"><h3>The complete Silent Scale set</h3><p class="num" data-price>$29</p><p class="dim">US dollars, paid once</p>
+<ul id="inc"><li>Premium Animations, 50 pages and 14 prompts</li><li>The Characters, 87 pages and 31 prompts</li><li>Monetize, 61 pages and 11 prompts</li><li>The character pictures in a ZIP file</li></ul>
+<a class="tape" id="buy" href="https://thesilentscale.gumroad.com/l/gfpglv">Get all three courses</a><p class="note" id="note" role="status">7-day money back guarantee. Checkout and downloads are handled by Gumroad.</p></div></div>
+</div></section>
+
+<style>
+.qa{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(28px,6vw,100px)}details{border-bottom:1px solid var(--line)}summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:21px 0;font-weight:700;font-size:18.5px;line-height:1.35}summary::-webkit-details-marker{display:none}summary::after{content:"";flex:none;width:30px;height:9px;background:var(--tape);transform:rotate(-4deg);transition:transform .35s cubic-bezier(.2,1.6,.4,1),width .35s}details[open] summary::after{transform:rotate(86deg)}details p{padding:0 40px 24px 0;color:#cdd2ea}
+.end{overflow:clip;padding-block:0;isolation:isolate}.end .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:20px}.end h2{font-size:clamp(25px,4.3vw,56px)}.end .fig{width:100%;max-width:640px;margin-top:20px}.end .fig img{width:100%}
+footer{border-top:1px solid var(--line);padding:44px 0 60px;font-size:14px;line-height:1.6;color:var(--dim);background:var(--bg)}footer .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px 60px}footer p{max-width:86ch;margin-bottom:10px}footer nav{display:grid;align-content:start}footer nav a{padding:10px 0;font-weight:600;color:var(--ink);font-size:15px}
+.bar{position:fixed;inset:auto 0 0;z-index:35;display:none;align-items:center;justify-content:space-between;gap:14px;background:#090b1af7;border-top:1px solid var(--line);padding:10px 18px calc(10px + env(safe-area-inset-bottom,0px));transform:translateY(110%);transition:transform .35s cubic-bezier(.2,.8,.2,1),visibility .35s;visibility:hidden}.bar.on{transform:none;visibility:visible}.bar b{font-size:20px;font-weight:800;line-height:1.1}.bar span{display:block;font-size:13px;color:var(--dim)}.bar .tape{min-height:48px;padding:8px 24px;font-size:16px}
+@media(max-width:860px){.bar{display:flex}footer{padding-bottom:110px}.nav .tape{display:none}}@media(max-width:760px){.qa,.end .wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}.end{padding-top:40px}details p{padding-right:0}}
+</style>
+<section id="questions" data-room="0"><div class="wrap qa"><h2>Good questions</h2><div>
+<details open><summary>What exactly do I get?</summary><p>Three courses as PDF ebooks: 198 pages, 56 prompts and 25 characters, plus a ZIP file with the character pictures. The PDFs open on a phone, tablet or computer. They’re written guides, not video lessons.</p></details>
+<details><summary>I’ve never animated anything. Can I follow it?</summary><p>Yes. Course 1 starts with setting up the tools and tells you what to type at each step. You don’t need to draw, code or know any editing software.</p></details>
+<details><summary>Do I need both Claude and Gemini Neon?</summary><p>For animating, either one works, and Course 1 covers both. Gemini is also what makes the character images. If you want to spend less at first, start with Claude Pro and ElevenLabs.</p></details>
+<details><summary>Can I use the characters in my own videos?</summary><p>Yes, that’s what they’re for. Everyone who buys gets the same prompts though, so Course 2 shows you how to change yours before you post. The SHHH mascot is our brand and isn’t part of the set.</p></details>
+<details><summary>Can I sell animations I make with this?</summary><p>That’s what Course 3 is about. Check the terms of the AI tools you use, since each has its own rules on commercial work.</p></details>
+<details><summary>Will I make money or go viral?</summary><p>We can’t promise that, and you should be careful with anyone who does. You’ll get the steps, prices, scripts and plan. Results depend on your work, your market and some luck.</p></details>
+<details><summary>How do I get it, and can I get a refund?</summary><p>You pay on Gumroad and download your files there. There’s a 7-day money back guarantee.</p></details>
+<details><summary>How long until my first video?</summary><p>The plan in Course 1 is seven days at an hour or two a day. The second video goes faster, because the character and style are already made.</p></details>
+</div></div></section>
+
+<section class="end" data-room="0"><div class="wrap"><div><h2>Stay quiet. Let the work talk.</h2><p class="lead" style="margin:22px 0 28px">Your first character is one prompt away.</p><div class="act" style="margin:0 0 40px"><a class="tape" href="#price">Get all three courses</a></div></div><span class="fig"><img src="a/pose.webp" alt="" width="1024" height="1024" loading="lazy"><i class="ey" style="left:36.13%;top:29.2%"></i><i class="ey" style="left:50.59%;top:29.2%"></i></span></div></section>
+</main>
+<footer><div class="wrap"><nav aria-label="Footer"><a href="#top">Back to top</a><a href="https://www.tiktok.com/@silentscale7">TikTok</a></nav><div>
+<p>Silent Scale is independent. It isn’t affiliated with, sponsored by or endorsed by Anthropic, Google, ElevenLabs, OpenAI, CapCut, TikTok or YouTube. Their names belong to them.</p>
+<p>The courses are for education. We don’t promise income, views or followers. The courses are for your personal use, so please don’t resell or share the files.</p><p>© 2026 Silent Scale</p></div></div></footer>
+<div class="bar" id="bar"><div><b data-price>$29</b><span>All three courses</span></div><a class="tape" href="#price">Get the courses</a></div>
+<dialog id="dlg" aria-label="Course page"><button class="x" type="button" id="dx">Close</button><img id="dimg" alt=""></dialog>
+
+<script src="chars.js"></script>
+<script>
+{
+// ---- Settings: the checkout link and the price ----
+const CHECKOUT_URL = 'https://thesilentscale.gumroad.com/l/gfpglv';
+const PRICE = '$29';
+// ------------------------------------------
+
+const $ = id => document.getElementById(id), all = q => [...document.querySelectorAll(q)];
+const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+all('[data-price]').forEach(e => e.textContent = PRICE);
+
+const buy = $('buy');
+if (CHECKOUT_URL) buy.href = CHECKOUT_URL;
+else buy.addEventListener('click', e => { e.preventDefault(); $('note').textContent = 'Checkout isn’t open yet. Follow @silentscale7 on TikTok to hear when it is.'; });
+$('inc').querySelectorAll('li').forEach(li => li.insertAdjacentHTML('afterbegin', '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 11l5 5L17 4"/></svg>'));
+
+// Character ribbon, moved by the scroll
+const heads = CHARS.map(c => `<img src="a/h_${c.id}.webp" alt="" width="92" height="103">`).join('');
+$('ribbon').innerHTML = heads + heads;
+$('wave').innerHTML = Array.from({length:44}, (_, i) => `<i style="--n:${i};--h:${Math.round(22 + 70 * Math.abs(Math.sin(i * 1.7) * Math.cos(i * .43)))}"></i>`).join('');
+
+// Tape that lifts when tapped
+all('.ex .w').forEach(b => { b.setAttribute('aria-pressed', 'false'); b.onclick = () => b.setAttribute('aria-pressed', b.classList.toggle('off')); });
+
+// Character picker
+const pick = $('pick');
+pick.innerHTML = CHARS.map(c => `<button type="button" data-id="${c.id}" aria-pressed="false" aria-label="${c.name}" title="${c.name}"><img src="a/h_${c.id}.webp" alt="" loading="lazy"></button>`).join('');
+const show = (id, anim) => {
+  const c = CHARS.find(x => x.id === id);
+  $('cast').style.setProperty('--k', c.color);
+  $('cn').textContent = c.name; $('cl').textContent = c.line; $('cs').textContent = c.stands; $('cm').textContent = c.move; $('cv').textContent = c.voice;
+  $('mvw').hidden = !c.move; $('vow').hidden = !c.voice;
+  $('mvw').firstElementChild.textContent = 'How the character moves';
+  $('pt').textContent = 'Prompt: ' + c.name; $('p1').textContent = 'Who: ' + c.who; $('p2').textContent = 'Head: ' + c.head;
+  pick.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.id === id));
+  if (!anim) return;
+  $('big').textContent = c.name.replace('The ', '');
+  const old = [...$('act2').children]; old.forEach(o => { o.className = 'out'; setTimeout(() => o.remove(), 380); });
+  const im = new Image(); im.src = `a/t_${id}.webp`; im.alt = c.name; im.className = 'in'; $('act2').append(im);
+  const inf = document.querySelector('.info'); inf.classList.remove('sw'); void inf.offsetWidth; inf.classList.add('sw');
+};
+let auto = !calm, seen = false, turn = 0;
+pick.onclick = e => { const b = e.target.closest('button'); if (!b) return; auto = false; $('stage').setAttribute('aria-live', 'polite'); show(b.dataset.id, true); };
+show('king');
+// The cast introduces itself until someone picks a face
+const sio = new IntersectionObserver(([e]) => { seen = e.isIntersecting; }, {threshold: .45}); sio.observe($('stage'));
+$('cast').addEventListener('pointerdown', () => { auto = false; });
+setInterval(() => { if (auto && seen && !document.hidden) show(CHARS[turn = (turn + 1) % CHARS.length].id, true); }, 4200);
+$('stage').addEventListener('pointermove', e => { if (calm || e.pointerType !== 'mouse') return; const r = $('stage').getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5; $('act2').style.transform = `translateX(${x * 34}px)`; $('big').style.transform = `translateX(${x * -70}px)`; });
+
+// Look inside: page scrollers and the enlarged page
+const arrow = d => `<svg viewBox="0 0 18 18" aria-hidden="true"><path d="${d < 0 ? 'M11 3L5 9l6 6' : 'M7 3l6 6-6 6'}"/></svg>`;
+all('.sc').forEach(s => {
+  s.innerHTML = s.dataset.pages.split('|').map(p => { const [n, t] = p.split(':'); return `<button type="button" aria-label="Enlarge: ${t}"><img src="a/k${s.dataset.k}_${n}.webp" alt="${t}" loading="lazy" width="760" height="1013"></button>`; }).join('');
+  const go = d => s.scrollBy({left: d * (s.firstElementChild.offsetWidth + 18), behavior: calm ? 'auto' : 'smooth'});
+  [-1, 1].forEach(d => { const b = document.createElement('button'); b.className = 'ar'; b.type = 'button'; b.ariaLabel = d < 0 ? 'Previous page' : 'Next page'; b.innerHTML = arrow(d); b.onclick = () => go(d); s.previousElementSibling.append(b); });
+  const bend = () => { if (calm) return; const m = s.scrollLeft + s.clientWidth / 2; [...s.children].forEach(b => { const t = Math.max(-1.2, Math.min(1.2, (b.offsetLeft - s.offsetLeft + b.offsetWidth / 2 - m) / s.clientWidth * 2)); b.style.transform = `rotateY(${t * -26}deg) translateZ(${-Math.abs(t) * 70}px)`; }); };
+  s.addEventListener('scroll', () => requestAnimationFrame(bend), {passive: true}); addEventListener('resize', bend); bend();
+  s.onkeydown = e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); go(e.key === 'ArrowRight' ? 1 : -1); } };
+  s.onclick = e => { const i = e.target.closest('button')?.firstElementChild; if (i) { $('dimg').src = i.src; $('dimg').alt = i.alt; $('dlg').showModal(); } };
+});
+$('dx').onclick = () => $('dlg').close();
+$('dlg').onclick = e => { if (e.target === $('dlg')) $('dlg').close(); };
+
+// Videos: silent loops while visible, full video with sound on tap
+const vio = new IntersectionObserver(es => es.forEach(({target: v, isIntersecting: on}) => {
+  if (v.dataset.full) { if (!on) v.pause(); return; }
+  if (calm) return;
+  if (on) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); } else v.pause();
+}), {threshold: .15});
+all('video').forEach(v => vio.observe(v));
+all('.ph').forEach(p => p.querySelector('button').onclick = () => {
+  all('.ph video').forEach(v => v.pause());
+  const v = p.querySelector('video'); v.dataset.full = 1; v.src = p.dataset.full; v.muted = false; v.loop = false; v.controls = true; p.classList.add('play'); v.play().catch(() => {}); v.focus();
+});
+
+// The light in the room follows the course you're reading
+const rio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) document.body.dataset.room = e.target.dataset.room; }), {rootMargin: '-45% 0px -45% 0px'});
+all('section').forEach(s => { s.dataset.room ??= '0'; rio.observe(s); });
+let priceOn = false;
+const pio = new IntersectionObserver(([e]) => { priceOn = e.isIntersecting; frame(); }, {threshold: .08});
+
+// Red tape wipes across each heading and leaves the words behind
+if (!calm) {
+  const wio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.remove('pre'); e.target.classList.add('go'); wio.unobserve(e.target); } }), {threshold: .5});
+  all('h2').forEach(h => { h.innerHTML = `<span>${h.innerHTML}</span><i aria-hidden="true"></i>`; h.classList.add('wp', 'pre'); wio.observe(h); });
+  const words = $('idea').textContent; let n = 0;
+  $('idea').setAttribute('aria-label', words);
+  $('idea').innerHTML = words.split(' ').map(w => `<b style="display:inline-block;font-weight:inherit" aria-hidden="true">${[...w].map(c => `<span style="--n:${n++}">${c}</span>`).join('')}</b>`).join(' ');
+  const tio = new IntersectionObserver(([e]) => { if (e.isIntersecting) { $('idea').classList.add('on'); tio.disconnect(); } }, {threshold: .6}); tio.observe($('idea'));
+}
+
+// Books: tap to open
+all('.bk').forEach(b => b.querySelector('button').onclick = e => { const on = b.classList.toggle('op'); e.currentTarget.setAttribute('aria-expanded', on); b.querySelector('p').textContent = on ? 'Tap to close' : 'Tap to open'; frame(); });
+
+// The SHHH guy watches you
+const figs = all('.fig');
+const look = (x, y) => figs.forEach(f => { const r = f.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; const dx = x - (r.left + r.width * .44), dy = y - (r.top + r.height * .29), d = Math.hypot(dx, dy) || 1, k = Math.min(1, d / 260), w = r.width; f.querySelectorAll('.ey').forEach(i => i.style.transform = `translate(${dx / d * k * w * .021}px,${dy / d * k * w * .011}px)`); });
+let lastMove = 0;
+if (!calm) {
+  addEventListener('pointermove', e => { lastMove = Date.now(); look(e.clientX, e.clientY); }, {passive: true});
+  setInterval(() => { if (Date.now() - lastMove > 2600 && !document.hidden) look(innerWidth * Math.random(), innerHeight * Math.random()); }, 1700);
+}
+
+// Cash
+const cv = $('cash'), cx = cv.getContext('2d'), notes = ['a/bill0.webp', 'a/bill2.webp'].map(s => { const i = new Image(); i.src = s; return i; });
+let bits = [], flying = false, last = 0;
+const drop = o => { if (bits.length < 90) bits.push({a: Math.random() * 6.3, s: (Math.random() - .5) * 5, f: Math.random() * 6.3, fs: 3 + Math.random() * 5, w: 46 + Math.random() * 54, i: notes[Math.random() * 2 | 0], ...o}); };
+const fly = now => {
+  const dt = Math.min(.034, (now - last) / 1000), q = Math.min(2, devicePixelRatio || 1); last = now;
+  if (cv.width !== Math.round(innerWidth * q)) cv.width = Math.round(innerWidth * q); if (cv.height !== Math.round(innerHeight * q)) cv.height = Math.round(innerHeight * q);
+  cx.setTransform(1, 0, 0, 1, 0, 0); cx.clearRect(0, 0, cv.width, cv.height);
+  bits = bits.filter(b => b.y < innerHeight + 90);
+  for (const b of bits) {
+    b.vy = Math.min(b.vy + 760 * dt, 270 + b.w); b.vx *= 1 - 1.5 * dt; b.f += b.fs * dt; b.a += b.s * dt * .5; b.x += (b.vx + Math.sin(b.f * .6) * 46) * dt; b.y += b.vy * dt;
+    if (!b.i.naturalWidth) continue;
+    const h = b.w * b.i.naturalHeight / b.i.naturalWidth, c = Math.cos(b.a), n = Math.sin(b.a), k = Math.cos(b.f);
+    cx.setTransform(q * c, q * n, -n * k * q, c * k * q, b.x * q, b.y * q); cx.drawImage(b.i, -b.w / 2, -h / 2, b.w, h);
+  }
+  if (bits.length) requestAnimationFrame(fly); else { flying = false; cx.setTransform(1, 0, 0, 1, 0, 0); cx.clearRect(0, 0, cv.width, cv.height); }
+};
+const start = () => { if (!flying) { flying = true; last = performance.now(); requestAnimationFrame(fly); } };
+const burst = (x, y, n) => { if (calm) return; for (let i = 0; i < n; i++) { const a = -Math.PI / 2 + (Math.random() - .5) * 2.3, v = 380 + Math.random() * 620; drop({x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v}); } start(); };
+all('.tape').forEach(t => {
+  t.addEventListener('click', e => { const r = t.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height / 2, 22); });
+  t.addEventListener('pointermove', e => { if (calm || e.pointerType !== 'mouse') return; const r = t.getBoundingClientRect(); t.style.translate = `${(e.clientX - r.left - r.width / 2) * .12}px ${(e.clientY - r.top - r.height / 2) * .22}px`; });
+  t.addEventListener('pointerleave', () => { t.style.translate = ''; });
+});
+$('shh').onclick = e => { const f = $('shh'); f.style.animation = 'none'; void f.offsetWidth; f.style.animation = ''; f.classList.remove('no'); void f.offsetWidth; f.classList.add('no'); burst(e.clientX, e.clientY, 26); };
+let rained = calm;
+const mio = new IntersectionObserver(([e]) => { if (e.isIntersecting && !rained) { rained = true; let n = 0; const t = setInterval(() => { drop({x: Math.random() * innerWidth, y: -60, vx: 0, vy: 80}); start(); if (++n > 20) clearInterval(t); }, 90); } }, {threshold: .3}); mio.observe(document.querySelector('.offer'));
+
+// Cards lean toward the pointer
+all('.tlt').forEach(t => {
+  t.addEventListener('pointermove', e => { if (calm || e.pointerType !== 'mouse') return; const r = t.getBoundingClientRect(); t.style.setProperty('--ry', ((e.clientX - r.left) / r.width - .5) * 17 + 'deg'); t.style.setProperty('--rx', ((e.clientY - r.top) / r.height - .5) * -13 + 'deg'); });
+  t.addEventListener('pointerleave', () => { t.style.setProperty('--ry', '0deg'); t.style.setProperty('--rx', '0deg'); });
+});
+
+// Scroll depth, eased so it glides
+let mx = 0, my = 0, tx = 0, ty = 0, sy = scrollY, on = false;
+const deep = all('[data-p]'), books = all('.bk'), steps = all('.step'), hero = $('hero'), clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+function frame() {
+  const y = scrollY, h = innerHeight;
+  $('nav').classList.toggle('on', y > 40);
+  $('bar').classList.toggle('on', y > h * .9 && !priceOn);
+  if (calm) return;
+  const v = y - sy;
+  $('ribbon').style.transform = `translateX(${-(sy * .5) % (CHARS.length * 106)}px) skewX(${clamp(v * .05, -14, 14)}deg)`;
+  if (y < h * 1.6) deep.forEach(e => { const k = e.dataset.t || 0; e.style.transform = `translate3d(${mx * k}px,${-sy * e.dataset.p + my * k * .5}px,0)` + (e.classList.contains('guy') ? ` perspective(1200px) rotateY(${mx * 9}deg) rotateX(${my * -5}deg)` : ''); });
+  books.forEach(b => {
+    const r = b.getBoundingClientRect(); if (r.bottom < -100 || r.top > h + 100) return;
+    const t = clamp((r.top + r.height / 2 - h / 2) / h, -1, 1), o = b.classList.contains('op'), n = b.querySelector('button').style;
+    n.setProperty('--ry', (o ? 0 : -14 - t * 34 + mx * 12) + 'deg'); n.setProperty('--pk', -34 * clamp(1 - Math.abs(t) * 2.4, 0, 1) + 'deg'); n.setProperty('--gl', 50 + t * 130 + '%');
+  });
+  if (steps[0].getBoundingClientRect().top < h && steps[4].getBoundingClientRect().bottom > 0) steps.forEach((s, i) => { const nx = steps[i + 1]; if (!nx) return; const p = clamp(1 - (nx.getBoundingClientRect().top - s.getBoundingClientRect().top) / s.offsetHeight, 0, 1); s.style.transform = `scale(${1 - p * .07})`; s.style.setProperty('--d', p * .62); });
+}
+const run = () => { sy += (scrollY - sy) * .16; mx += (tx - mx) * .09; my += (ty - my) * .09; frame(); if (Math.abs(scrollY - sy) > .4 || Math.abs(tx - mx) + Math.abs(ty - my) > .002) requestAnimationFrame(run); else { sy = scrollY; on = false; frame(); } };
+const ask = () => { if (!on) { on = true; requestAnimationFrame(run); } };
+addEventListener('scroll', ask, {passive: true}); addEventListener('resize', ask);
+addEventListener('pointermove', e => { if (e.pointerType === 'mouse') { tx = e.clientX / innerWidth - .5; ty = e.clientY / innerHeight - .5; ask(); } }, {passive: true});
+pio.observe($('price')); frame();
+}
+</script>
+</body>
+</html>
